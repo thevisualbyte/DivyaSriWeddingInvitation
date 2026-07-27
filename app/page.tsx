@@ -134,13 +134,12 @@ export default function Home() {
             leading to her wedding with
           </motion.p>
 
-          <motion.p 
-            {...fadeInUp}
-            className="text-lg text-gray-700 dark:text-gray-200 mb-12 font-serif"
-          >
-            Anurag Varma
-          </motion.p>
-
+  <motion.h2
+  {...fadeInUp}
+  className="text-4xl md:text-5xl font-serif font-light text-gray-900 dark:text-white mb-8 tracking-wide"
+>
+  Anurag Varma
+</motion.h2>
           <motion.p 
             {...fadeInUp}
             className="text-lg text-gray-700 dark:text-gray-200 mb-12 font-serif"
