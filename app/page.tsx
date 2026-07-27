@@ -136,7 +136,7 @@ export default function Home() {
 
   <motion.h2
   {...fadeInUp}
-  className="text-4xl md:text-5xl font-serif font-light text-gray-900 dark:text-white mb-8 tracking-wide"
+  className="text-5xl md:text-7xl font-serif font-light text-gray-900 dark:text-white tracking-wide mb-8"
 >
   Anurag Varma
 </motion.h2>
