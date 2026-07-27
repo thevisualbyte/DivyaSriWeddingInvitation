@@ -148,18 +148,25 @@ export default function Home() {
             20th–21st August, 2026
           </motion.p>
 
-          <motion.button 
-            {...fadeInUp}
-            className="px-8 py-3 bg-rose-500 hover:bg-rose-600 text-white rounded-full font-semibold transition-colors duration-300 shadow-lg hover:shadow-xl"
-          >
-            Explore Invitation
-          </motion.button>
+         <motion.button
+  {...fadeInUp}
+  onClick={() => {
+    document.getElementById("events")?.scrollIntoView({
+      behavior: "smooth",
+      block: "start",
+    });
+  }}
+  className="px-8 py-3 bg-rose-500 hover:bg-rose-600 text-white rounded-full font-semibold transition-colors duration-300 shadow-lg hover:shadow-xl cursor-pointer"
+>
+  Explore Invitation
+</motion.button>
         </div>
       </motion.section>
 
       {/* Event Details Section */}
-      <motion.section 
-        className="py-20 px-4 max-w-5xl mx-auto"
+      <motion.section
+  id="events"
+  className="py-20 px-4 max-w-5xl mx-auto"
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
         transition={{ duration: 0.6 }}
@@ -210,7 +217,9 @@ export default function Home() {
           >
             <div className="flex items-center gap-3 mb-4">
               <div className="w-3 h-3 rounded-full bg-orange-500"></div>
-              <h3 className="text-2xl font-serif text-gray-900 dark:text-white">Reception</h3>
+              <h3 className="text-2xl font-serif text-gray-900 dark:text-white">
+  Reception &amp; Dinner
+</h3>
             </div>
             <p className="text-gray-700 dark:text-gray-200 mb-3">
               <strong>Date:</strong> Thursday, 20 August 2026
@@ -221,9 +230,7 @@ export default function Home() {
             <p className="text-gray-700 dark:text-gray-200 mb-4">
               <strong>Venue:</strong> D.G.B Convention, Sarpavaram, Kakinada
             </p>
-            <p className="text-sm text-gray-600 dark:text-gray-300 mb-4">
-              Followed by Dinner
-            </p>
+            
             <a 
               href="https://maps.app.goo.gl/3qUo1Huu5JzNdZCG9"
               target="_blank"
